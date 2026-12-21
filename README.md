@@ -37,6 +37,7 @@ Uma lista de sites e ferramentas que uso ou recomendo para produtividade, aprend
 - [ChatGPT](https://chat.openai.com) – Assistente com IA para produtividade, código e criatividade  
 - [TinyWow](https://tinywow.com/) – Ferramentas online grátis (PDF, imagens, vídeos, texto, etc.)  
 - [Remove.bg](https://www.remove.bg/) – Remoção de fundo de imagens instantaneamente  
+- [ReMynd](https://remyndai.com) – Aplicación de escritorio para macOS que le da a tu computadora memoria fotográfica local para ti y tus agentes de IA. Captura ventanas activas y transcribe audio localmente en tu Mac, guardado en tu computadora por defecto.
 
 ---
 
